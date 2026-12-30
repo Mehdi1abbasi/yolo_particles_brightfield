@@ -1,0 +1,13 @@
+train: dataset/train/images
+val: dataset/valid/images
+test: dataset/test/images
+
+nc: 1
+names: ['Particle']
+
+roboflow:
+  workspace: mehdis-workspace-qfhp2
+  project: particle-in-blood-flow
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mehdis-workspace-qfhp2/particle-in-blood-flow/dataset/dataset
