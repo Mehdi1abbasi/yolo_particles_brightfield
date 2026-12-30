@@ -28,6 +28,7 @@ To overcome this, we establish a combined **AI Detection + Lagrangian Tracking**
 
 ##Repository Architecture
 
+```
 
 yolo_particles_brightfield/
 ├── dataset/
@@ -47,6 +48,8 @@ yolo_particles_brightfield/
 ├── yolo11m.pt                 # Pretrained YOLO11 medium weights
 ├── requirements.txt           # Python dependencies
 └── README.md
+
+```
 
 ---
 
